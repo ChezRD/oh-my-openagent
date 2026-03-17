@@ -36,7 +36,7 @@ export const RETRYABLE_ERROR_PATTERNS = [
   /temporarily.?unavailable/i,
   /try.?again/i,
   /credit.*balance.*too.*low/i,
-  /insufficient.?(?:credits?|funds?|balance)/i,
+  /insufficient.?(?:credits?|funds?|balance|quota)/i,
   /(?:^|\s)429(?:\s|$)/,
   /(?:^|\s)503(?:\s|$)/,
   /(?:^|\s)529(?:\s|$)/,
